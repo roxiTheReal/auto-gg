@@ -1,0 +1,14 @@
+{
+  "key.autogg.gg": "Send GG",
+  "key.autogg.gl": "Send GL",
+  "key.autogg.silly": "Send :3",
+  "category.autogg": "Auto GG/GL/:3",
+  "text.autoconfig.autogg.option.ggMessages": "Your GGs",
+  "text.autoconfig.autogg.option.glMessages": "Your GLs",
+  "text.autoconfig.autogg.option.sillyMessages": "Your :3's",
+  "text.autoconfig.autogg.option.suffix": "Message Suffix",
+  "text.autoconfig.autogg.option.uppercase": "Uppercase Messages",
+  "text.autoconfig.autogg.title": "Auto GG/GL/:3",
+  "modmenu.nameTranslation.autogg": "Auto GG/GL/:3",
+  "modmenu.descriptionTranslation.autogg": "Send gg/gl/:3 with the press of a button!"
+}

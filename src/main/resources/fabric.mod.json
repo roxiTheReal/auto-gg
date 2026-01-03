@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "autogg",
+  "version": "${version}",
+  "name": "Auto GG",
+  "description": "Send gg/gl/:3 with the press of a button!",
+  "authors": [
+    "Roxi"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/autogg/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.roxismods.autogg.client.AutoGgClient"
+    ],
+    "modmenu": [
+      "com.roxismods.autogg.AutoGgModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
